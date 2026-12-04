@@ -78,9 +78,9 @@
 <h3 align="center">GitHub Stats</h3>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Iventyk&theme=tokyonight" height="125"/>
-  <img src="https://streak-stats.demolab.com/?user=Iventyk&theme=tokyonight&hide_border=true" height="125"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Iventyk&theme=tokyonight" height="125"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Iventyk&theme=tokyonight" height="149"/>
+  <img src="https://streak-stats.demolab.com/?user=Iventyk&theme=tokyonight&hide_border=true" height="149"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Iventyk&theme=tokyonight" height="149"/>
 </p>
 <h3 align="center">My Projects & Technologies</h3>
 
